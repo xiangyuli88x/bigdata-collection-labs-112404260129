@@ -1,0 +1,8 @@
+{
+  "before_count": 10,
+  "max_id": 10,
+  "captured_at": "2026-12-08T15:23:02.416248+08:00",
+  "database": "smartpark_lab",
+  "host": "mysql",
+  "mysql_version": "8.4.11"
+}

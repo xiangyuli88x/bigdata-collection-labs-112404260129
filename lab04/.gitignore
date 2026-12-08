@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.scrapy/
+**/.env
+**/.env.*
+!**/.env.example
+/实验4/

@@ -1,0 +1,57 @@
+2026-12-08 07:23:02 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-12-08 07:23:02 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware',
+ 'scrapy.spidermiddlewares.metacopy.MetaCopyDetectionMiddleware']
+2026-12-08 07:23:02 [scrapy.middleware] INFO: Enabled item pipelines:
+['shici.pipelines.MySQLPipeline']
+2026-12-08 07:23:02 [scrapy.core.engine] INFO: Spider opened
+2026-12-08 07:23:02 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-12-08 07:23:04 [tangshi] INFO: 列表地址=http://www.bspider.top/gushiwen/ts/，状态=200，列表节点数=10
+2026-12-08 07:23:40 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-12-08 07:23:40 [scrapy.extensions.feedexport] INFO: Stored json feed (10 items) in: data/tangshi_mysql.json
+2026-12-08 07:23:40 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 3886,
+ 'downloader/request_count': 13,
+ 'downloader/request_method_count/GET': 13,
+ 'downloader/response_bytes': 94520,
+ 'downloader/response_count': 13,
+ 'downloader/response_status_count/200': 11,
+ 'downloader/response_status_count/502': 2,
+ 'elapsed_time_seconds': 37.85349884099924,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 12, 8, 7, 23, 40, 726894, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 306023,
+ 'httpcompression/response_count': 11,
+ 'item_scraped_count': 10,
+ 'items_per_minute': 16.216216216216214,
+ 'log_count/INFO': 3,
+ 'memusage/max': 83595264,
+ 'memusage/startup': 83595264,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': 17.83783783783784,
+ 'retry/count': 2,
+ 'retry/reason_count/502 Bad Gateway': 2,
+ 'scheduler/dequeued': 13,
+ 'scheduler/dequeued/memory': 13,
+ 'scheduler/enqueued': 13,
+ 'scheduler/enqueued/memory': 13,
+ 'start_time': datetime.datetime(2026, 12, 8, 7, 23, 2, 875200, tzinfo=datetime.timezone.utc)}
+2026-12-08 07:23:40 [scrapy.core.engine] INFO: Spider closed (finished)
