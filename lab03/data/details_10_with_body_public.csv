@@ -1,0 +1,11 @@
+﻿邮件ID,发件人,邮箱,主题,时间,正文,附件文件,正文状态
+MAIL0001,发件人01,sender01@example.com,邮件主题01（已脱敏）,Dec 6,正文已脱敏（原文395字）,,成功
+MAIL0002,发件人02,sender02@example.com,邮件主题02（已脱敏）,Dec 4,正文已脱敏（原文236字）,,成功
+MAIL0003,发件人02,sender02@example.com,邮件主题03（已脱敏）,Dec 2,正文已脱敏（原文236字）,,成功
+MAIL0004,发件人03,sender03@example.com,邮件主题04（已脱敏）,Dec 2,正文已脱敏（原文629字）,,成功
+MAIL0005,发件人04,sender04@example.com,邮件主题05（已脱敏）,Nov 28,正文已脱敏（原文79字）,,成功
+MAIL0006,发件人01,sender01@example.com,邮件主题06（已脱敏）,Nov 28,正文已脱敏（原文473字）,,成功
+MAIL0007,发件人04,sender04@example.com,邮件主题07（已脱敏）,Nov 28,正文已脱敏（原文56字）,,成功
+MAIL0008,发件人04,sender04@example.com,邮件主题08（已脱敏）,Nov 27,正文已脱敏（原文57字）,,成功
+MAIL0009,发件人05,sender05@example.com,邮件主题09（已脱敏）,Nov 26,正文已脱敏（原文338字）,,成功
+MAIL0010,发件人05,sender05@example.com,邮件主题10（已脱敏）,Nov 26,正文已脱敏（原文187字）,,成功

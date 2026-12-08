@@ -1,0 +1,109 @@
+{
+  "run_date": "2026-12-08",
+  "verification_scope": "本地CSV回读、字段对应及计数；未在报告整理阶段重新登录或逐封网页人工核对",
+  "basic_rows": 10,
+  "basic_columns": 5,
+  "detail_rows": 10,
+  "detail_columns": 8,
+  "unique_mail_ids": 10,
+  "basic_field_matching_rows": 10,
+  "missing_sender_emails": 0,
+  "missing_basic_field_cells": 0,
+  "body_success_rows": 10,
+  "body_failure_rows": 0,
+  "body_nonempty_rows": 10,
+  "body_empty_rows": 0,
+  "body_characters_total": 2686,
+  "body_characters_min": 56,
+  "body_characters_max": 629,
+  "attachment_rows": 0,
+  "attachment_download_implemented": false,
+  "per_mail": [
+    {
+      "mail_alias": "MAIL0001",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 395,
+      "body_status": "成功"
+    },
+    {
+      "mail_alias": "MAIL0002",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 236,
+      "body_status": "成功"
+    },
+    {
+      "mail_alias": "MAIL0003",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 236,
+      "body_status": "成功"
+    },
+    {
+      "mail_alias": "MAIL0004",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 629,
+      "body_status": "成功"
+    },
+    {
+      "mail_alias": "MAIL0005",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 79,
+      "body_status": "成功"
+    },
+    {
+      "mail_alias": "MAIL0006",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 473,
+      "body_status": "成功"
+    },
+    {
+      "mail_alias": "MAIL0007",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 56,
+      "body_status": "成功"
+    },
+    {
+      "mail_alias": "MAIL0008",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 57,
+      "body_status": "成功"
+    },
+    {
+      "mail_alias": "MAIL0009",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 338,
+      "body_status": "成功"
+    },
+    {
+      "mail_alias": "MAIL0010",
+      "basic_fields_match": true,
+      "sender_email_present": true,
+      "body_characters": 187,
+      "body_status": "成功"
+    }
+  ],
+  "raw_sources": [
+    {
+      "file": "basic_10.csv",
+      "bytes": 1325,
+      "sha256": "83e8d03955722200acbda90949afb950c864045ee7bedd6ec610d6ac3815396f",
+      "modified_at": "2026-12-08T14:39:51.054431+08:00",
+      "utf8_bom": true
+    },
+    {
+      "file": "details_10_with_body.csv",
+      "bytes": 7106,
+      "sha256": "f1c5d88623bfb4ba50a64a991d46569b8f4443034d9eeee82c528f1c91c63bfd",
+      "modified_at": "2026-12-08T14:40:07.580670+08:00",
+      "utf8_bom": true
+    }
+  ]
+}

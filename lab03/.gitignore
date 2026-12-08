@@ -1,0 +1,21 @@
+# 原始邮件、私人附件和登录信息仅保留在本地。
+private_data/
+attachments/
+attachments_playwright/
+.env
+config.ini
+.auth/
+playwright/.auth/
+auth.json
+state.json
+*storage_state*.json
+user-data/
+__pycache__/
+.ipynb_checkpoints/
+*.crdownload
+
+# 10封邮件脚本的原始结果和原始运行日志仅保留本地。
+/basic_10*.csv
+/details_10_with_body*.csv
+*.log
+/logs/
